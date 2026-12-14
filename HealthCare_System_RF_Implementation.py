@@ -105,10 +105,9 @@ st.markdown("""
 # --------------------------Sidebar Colour--------------------------------
 
 # --------------------------Sidebar Menu----------------------------------
-# Included dashboard menu, it can be removed later after serving its purpose...
+
 with st.sidebar:
     selection = option_menu('Menu',
-                            # ['Looker Studio','Dashboard','How To Use','Get Glucose Level', 'BMI Calculation', 'Diabetes Diagnosis'],
                             ['How To Use','Get Glucose Level', 'BMI Calculation', 'Diabetes Diagnosis'],
                             default_index=0)
 # --------------------------Sidebar Menu----------------------------------
